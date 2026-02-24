@@ -1,0 +1,22 @@
+{
+  "name": "vs2019-blue-theme",
+  "displayName": "Visual Studio 2019 Blue Theme",
+  "description": "A VS Code color theme that mimics the classic Visual Studio 2019 Blue theme.",
+  "version": "1.0.0",
+  "publisher": "brian",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "VS2019 Blue",
+        "uiTheme": "vs",
+        "path": "./themes/vs2019-blue-color-theme.json"
+      }
+    ]
+  }
+}
